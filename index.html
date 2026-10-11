@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Douglas Rodrigues — Design & Direção de Arte</title>
+  <meta name="description" content="Douglas Rodrigues, especialista em Design & Direção de Arte. Branding, embalagens, campanhas e design digital que transformam marcas em experiências visuais.">
+  <meta name="theme-color" content="#0f0f10">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Douglas Rodrigues — Design & Direção de Arte">
+  <meta property="og:description" content="Design que transforma marcas em experiências visuais.">
+  <meta property="og:image" content="assets/hero.jpg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero.jpg">
+  <link rel="stylesheet" href="styles.css?v=17">
+  <script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="nav" aria-label="Navegação principal">
+    <a class="nav__brand" href="#topo" aria-label="Douglas Rodrigues, início">
+      <span class="nav__mark" aria-hidden="true"><img src="assets/logo.png" width="276" height="340" alt=""></span>
+      <span>Douglas Rodrigues</span>
+    </a>
+    <nav class="nav__links" id="nav-menu">
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#experiencia">Experiência</a>
+      <a class="nav__cta" href="#contato">Contato</a>
+    </nav>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+      <span class="nav__toggle-icon" aria-hidden="true"></span>
+      <span class="sr-only">Abrir menu</span>
+    </button>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- 01 · HERO -->
+    <!-- Efeito de rolagem (efeito-rolagem.html): o hero fica preso, encolhe e esmaece
+         enquanto a faixa e os Projetos sobem por cima. -->
+    <div class="hero-stack">
+    <section class="hero" id="topo" aria-labelledby="hero-name">
+      <div class="hero__photo">
+        <img src="assets/hero.jpg" width="1793" height="894"
+             alt="Douglas Rodrigues sorrindo, de camiseta preta, sobre fundo escuro."
+             fetchpriority="high">
+      </div>
+
+      <div class="wrap">
+        <div class="hero__grid" data-hero-parallax>
+          <div class="hero__left reveal">
+            <p class="status"><span class="status__dot" aria-hidden="true"></span>Disponível para novos projetos e oportunidades.</p>
+            <p class="hero__role">Especialista em<br>Design &amp; Direção de Arte</p>
+          </div>
+          <div class="hero__right reveal">
+            <p class="hero__tag" aria-hidden="true">direção de arte</p>
+            <p class="hero__headline">Design que transforma marcas em experiências visuais.</p>
+            <p class="hero__support">Desenvolvo soluções visuais que conectam estratégia, criatividade e comunicação para construir marcas mais fortes e relevantes.</p>
+            <div class="hero__ctas">
+              <a class="btn btn--primary" href="#projetos">
+                <span class="btn__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.8"/></svg></span>
+                Explorar projetos
+              </a>
+              <a class="btn btn--ghost" href="#sobre">Sobre mim</a>
+            </div>
+          </div>
+        </div>
+
+        <h1 class="hero__name" id="hero-name" data-hero-parallax>
+          <span>Douglas</span>
+          <span class="hero__name-2">Rodrigues</span>
+        </h1>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Direção de Arte</span><span>Branding</span><span>Embalagens</span><span>Campanhas</span><span>Design Digital</span><span>Conteúdo Visual</span>
+        <span>Direção de Arte</span><span>Branding</span><span>Embalagens</span><span>Campanhas</span><span>Design Digital</span><span>Conteúdo Visual</span>
+      </div>
+    </div>
+
+    <!-- 02 · PROJETOS SELECIONADOS
+         Projetos do Behance (behance.net/drdesigner01). Capas em assets/projetos/*-capa.jpg (808x632). -->
+    <section class="section" id="projetos" aria-labelledby="projetos-title">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="label reveal"><b>(01)</b> Projetos selecionados</p>
+          <div class="reveal">
+            <h2 class="section__title" id="projetos-title">Projetos que vão além da <span class="serif accent">estética.</span></h2>
+            <p class="section__lead section__lead--projects">Cada projeto é uma oportunidade de transformar ideias em comunicação visual, conectar marcas às pessoas e criar experiências que geram valor.</p>
+          </div>
+        </div>
+
+        <ul class="projects">
+          <li class="project reveal">
+            <a class="project__link" href="cases/soldiers-banners.html">
+              <div class="project__cover">
+                <span class="project__badge"><b>P.</b>01</span>
+                <img src="assets/projetos/soldiers-banners-capa.jpg" width="1616" height="1263" loading="lazy" alt="Banners de site da Soldiers Nutrition para creatina, whey isolado e melatonina, com produtos em destaque e preços.">
+                <span class="project__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M5 4h7v7" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              </div>
+              <div class="project__meta">
+                <h3 class="project__name">Soldiers Nutrition</h3>
+                <p class="project__desc">Banners de site · 4 séries</p>
+              </div>
+            </a>
+          </li>
+          <li class="project reveal">
+            <a class="project__link" href="cases/emellus-carrossel.html">
+              <div class="project__cover">
+                <span class="project__badge"><b>P.</b>02</span>
+                <img src="assets/projetos/emellus-carrossel-capa.jpg" width="1616" height="1263" loading="lazy" alt="Capa do carrossel de social media da Emellus comparando creatina e glutamina, em tons de roxo.">
+                <span class="project__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M5 4h7v7" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              </div>
+              <div class="project__meta">
+                <h3 class="project__name">Emellus</h3>
+                <p class="project__desc">Embalagem, campanha e redes sociais</p>
+              </div>
+            </a>
+          </li>
+          <li class="project reveal">
+            <a class="project__link" href="cases/striva.html">
+              <div class="project__cover">
+                <span class="project__badge"><b>P.</b>03</span>
+                <img src="assets/projetos/striva-capa.jpg" width="1080" height="844" loading="lazy" alt="Landing page da Striva exibida em um notebook, com o painel financeiro da plataforma.">
+                <span class="project__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M5 4h7v7" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              </div>
+              <div class="project__meta">
+                <h3 class="project__name">Striva App</h3>
+                <p class="project__desc">Landing page de vendas para SaaS</p>
+              </div>
+            </a>
+          </li>
+          <li class="project reveal">
+            <a class="project__link" href="cases/nexus-identidade.html">
+              <div class="project__cover">
+                <span class="project__badge"><b>P.</b>04</span>
+                <img src="assets/projetos/nexus-identidade-capa.jpg" width="1134" height="886" loading="lazy" alt="Logotipo da Nexus Intelligent Marketing aplicado na tela de um notebook.">
+                <span class="project__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M5 4h7v7" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              </div>
+              <div class="project__meta">
+                <h3 class="project__name">Nexus Intelligent Marketing</h3>
+                <p class="project__desc">Identidade visual</p>
+              </div>
+            </a>
+          </li>
+          <li class="project reveal">
+            <a class="project__link" href="cases/riccimont.html">
+              <div class="project__cover">
+                <span class="project__badge"><b>P.</b>05</span>
+                <img src="assets/projetos/riccimont-capa.jpg" width="1134" height="886" loading="lazy" alt="Marca RicciMont Group aplicada em placas numa estrutura metálica de obra.">
+                <span class="project__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M5 4h7v7" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              </div>
+              <div class="project__meta">
+                <h3 class="project__name">RicciMont Group</h3>
+                <p class="project__desc">Identidade visual</p>
+              </div>
+            </a>
+          </li>
+          <li class="project reveal">
+            <a class="project__link" href="cases/nexus-club.html">
+              <div class="project__cover">
+                <span class="project__badge"><b>P.</b>06</span>
+                <img src="assets/projetos/nexus-club-capa.jpg" width="1080" height="844" loading="lazy" alt="Página de vendas do Nexus Club com dois empresários sobre fundo preto e amarelo.">
+                <span class="project__arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M5 4h7v7" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              </div>
+              <div class="project__meta">
+                <h3 class="project__name">Nexus Club</h3>
+                <p class="project__desc">Evento: página de vendas, campanha e materiais</p>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    </div><!-- /hero-stack -->
+
+    <!-- 03 · SOBRE
+         Mosaico com rolagem (seção 02 mosaico-scroll.html): a foto do centro começa cobrindo a tela,
+         recua até virar um mosaico com projetos do Behance e o título acende palavra por palavra. -->
+    <section id="sobre" aria-labelledby="sobre-title">
+      <div class="mosaico">
+        <div class="mosaico-palco">
+          <div class="mosaico-dentro">
+            <div class="mosaico-midia">
+              <div class="mosaico-col">
+                <figure class="mosaico-celula"><img src="assets/projetos/striva/01.jpg" width="1080" height="1440" loading="lazy" alt="Landing page da Striva."></figure>
+                <figure class="mosaico-celula"><img src="assets/projetos/nexus-club/01.jpg" width="1080" height="1440" loading="lazy" alt="Página de vendas do Nexus Club."></figure>
+              </div>
+              <div class="mosaico-col mosaico-col-meio">
+                <figure class="mosaico-celula"><img src="assets/projetos/soldiers-banners-capa.jpg" width="1616" height="1263" loading="lazy" alt="Banners da Soldiers Nutrition."></figure>
+                <figure class="mosaico-celula mosaico-centro"><img src="assets/sobre.webp" width="2000" height="1116" alt="Retrato de Douglas Rodrigues de camiseta preta, com as mãos entrelaçadas apoiadas no queixo."></figure>
+                <figure class="mosaico-celula"><img src="assets/projetos/riccimont-capa.jpg" width="1134" height="886" loading="lazy" alt="Identidade visual da RicciMont."></figure>
+              </div>
+              <div class="mosaico-col">
+                <figure class="mosaico-celula"><img src="assets/projetos/emellus-carrossel-capa.jpg" width="1616" height="1263" loading="lazy" alt="Carrossel da Emellus."></figure>
+                <figure class="mosaico-celula"><img src="assets/projetos/nexus-identidade-capa.jpg" width="1134" height="886" loading="lazy" alt="Identidade visual da Nexus."></figure>
+              </div>
+            </div>
+            <div class="mosaico-escuro" aria-hidden="true"></div>
+          </div>
+
+          <div class="mosaico-texto">
+            <p class="label mosaico-logo"><b>(02)</b> Sobre mim</p>
+            <h2 class="mosaico-titulo" id="sobre-title">
+              <span class="mosaico-linha">Criatividade com</span>
+              <span class="mosaico-linha">intenção. Design</span>
+              <span class="mosaico-linha">com <span class="serif accent">propósito.</span></span>
+            </h2>
+            <a class="mosaico-selo" href="#projetos">
+              <span class="mosaico-selo-fotos" aria-hidden="true">
+                <img class="ativa" src="assets/projetos/soldiers-banners-capa.jpg" alt="" loading="lazy">
+                <img src="assets/projetos/striva-capa.jpg" alt="" loading="lazy">
+                <img src="assets/projetos/riccimont-capa.jpg" alt="" loading="lazy">
+                <img src="assets/projetos/nexus-identidade-capa.jpg" alt="" loading="lazy">
+              </span>
+              <span>Ver projetos →</span>
+            </a>
+          </div>
+        </div>
+        <div class="mosaico-curso"></div>
+        <div class="mosaico-pausa"></div>
+      </div>
+
+      <div class="section about-bio">
+        <div class="wrap about">
+          <figure class="about__photo reveal">
+            <img src="assets/sobre-perfil.webp" width="1080" height="1440" loading="lazy"
+                 alt="Retrato de Douglas Rodrigues de gola alta preta, com luz roxa e grafismo em degradê ao fundo.">
+            <figcaption class="about__caption">Douglas Rodrigues</figcaption>
+          </figure>
+          <div class="about__text reveal">
+            <p><strong>Sou Douglas Rodrigues, especialista em design e comunicação visual</strong>, com experiência no desenvolvimento de projetos que unem direção de arte, estratégia e execução criativa.</p>
+            <p>Ao longo da minha trajetória, trabalhei na construção de campanhas, embalagens, lançamentos e materiais digitais, transformando objetivos de comunicação em soluções visuais consistentes.</p>
+            <p>Acredito que o bom design vai além de criar algo bonito. Ele precisa comunicar com clareza, fortalecer marcas e criar conexões reais com as pessoas.</p>
+            <p>Meu trabalho é guiado pela curiosidade, pelo olhar estratégico e pela busca constante por novas possibilidades criativas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · ESPECIALIDADES -->
+    <section class="section" id="especialidades" aria-labelledby="esp-title" style="padding-top:0">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="label reveal"><b>(03)</b> Especialidades</p>
+          <h2 class="section__title reveal" id="esp-title">Diferentes frentes. <span class="serif accent">Uma visão criativa.</span></h2>
+        </div>
+        <ol class="skills">
+          <li class="skill reveal"><h3>Direção de Arte</h3><p>Conceitos visuais que orientam campanhas e constroem narrativas consistentes para marcas.</p></li>
+          <li class="skill reveal"><h3>Branding &amp; Identidade Visual</h3><p>Sistemas visuais que traduzem a essência de uma marca e fortalecem seu posicionamento.</p></li>
+          <li class="skill reveal"><h3>Design de Embalagens</h3><p>Design de produtos que equilibra identidade, funcionalidade e impacto visual.</p></li>
+          <li class="skill reveal"><h3>Campanhas Publicitárias</h3><p>Criação de peças e conceitos visuais para lançamentos, publicidade e comunicação comercial.</p></li>
+          <li class="skill reveal"><h3>Design Digital</h3><p>Experiências visuais para sites, landing pages, e-commerce e plataformas digitais.</p></li>
+          <li class="skill reveal"><h3>Conteúdo Visual</h3><p>Desenvolvimento de peças criativas para redes sociais e canais de comunicação de marcas.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 05 · EXPERIÊNCIA
+         Preencha empresa, cargo e período. Remova a classe "xp__row--todo" de cada linha preenchida. -->
+    <section class="section" id="experiencia" aria-labelledby="xp-title" style="padding-top:0">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="label reveal"><b>(04)</b> Experiência</p>
+          <div class="reveal">
+            <h2 class="section__title section__title--xp" id="xp-title">Uma trajetória construída com <span class="serif accent">criatividade e evolução.</span></h2>
+            <p class="section__lead section__lead--xp">Experiência desenvolvida em diferentes contextos, conectando design, comunicação e objetivos de negócio.</p>
+          </div>
+        </div>
+        <ul class="xp">
+          <li class="xp__row xp__row--todo reveal"><p class="xp__company">Empresa</p><p class="xp__role">Cargo</p><p class="xp__period">Início — Atual</p></li>
+          <li class="xp__row xp__row--todo reveal"><p class="xp__company">Empresa</p><p class="xp__role">Cargo</p><p class="xp__period">Início — Fim</p></li>
+          <li class="xp__row xp__row--todo reveal"><p class="xp__company">Empresa</p><p class="xp__role">Cargo</p><p class="xp__period">Início — Fim</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 06 · FILOSOFIA CRIATIVA -->
+    <section class="philosophy" aria-labelledby="filo-title">
+      <div class="wrap">
+        <p class="label reveal"><b>(05)</b> Filosofia criativa</p>
+        <h2 class="philosophy__quote reveal" id="filo-title">Não é apenas sobre como parece. <span class="serif accent">É sobre o que comunica.</span></h2>
+        <div class="philosophy__cols reveal">
+          <p>Cada escolha visual tem um propósito. Da tipografia à composição, do conceito à execução, acredito que os detalhes fazem a diferença quando trabalham juntos para transmitir uma mensagem clara e construir uma identidade memorável.</p>
+          <p>Meu processo combina repertório visual, pensamento estratégico e atenção à execução para transformar desafios em soluções criativas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 · CONTATO
+         Botão principal abre o WhatsApp; a lista traz e-mail, LinkedIn, Instagram e Behance. -->
+    <section class="section contact" id="contato" aria-labelledby="contato-title">
+      <div class="wrap">
+        <p class="label reveal"><b>(06)</b> Contato</p>
+        <h2 class="contact__title reveal" id="contato-title">Tem uma ideia?<br><span class="serif accent">Vamos dar forma a ela.</span></h2>
+        <div class="contact__grid">
+          <div class="reveal">
+            <p class="contact__lead">Estou aberto a novos desafios, projetos criativos e oportunidades de colaboração. Se você procura alguém que una visão criativa, pensamento estratégico e execução, vamos conversar.</p>
+            <div class="contact__ctas">
+              <a class="btn btn--primary" href="https://wa.me/5511919386035" target="_blank" rel="noopener">
+                <span class="btn__icon btn__icon--whatsapp" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span>
+                Entrar em contato
+              </a>
+            </div>
+          </div>
+          <ul class="contact__list reveal">
+            <li><a href="mailto:dk99992462@gmail.com"><span><small>E-mail</small><span>dk99992462@gmail.com</span></span><span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/douglas--rodrigues" target="_blank" rel="noopener"><span><small>LinkedIn</small><span>/in/douglas--rodrigues</span></span><span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.instagram.com/douglasdr__" target="_blank" rel="noopener"><span><small>Instagram</small><span>@douglasdr__</span></span><span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.behance.net/drdesigner01" target="_blank" rel="noopener"><span><small>Behance</small><span>/drdesigner01</span></span><span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="wrap">
+          <div class="footer__row">
+            <p>© <span data-year>2026</span> Douglas Rodrigues · Design &amp; Direção de Arte</p>
+            <a href="#topo">Voltar ao topo ↑</a>
+          </div>
+          <p class="footer__name" aria-hidden="true">Douglas Rodrigues</p>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js?v=17" defer></script>
+</body>
+</html>
