@@ -105,7 +105,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   width: 34px; height: 34px; border-radius: 50%;
   background: #1d1a22; border: 1px solid rgba(217, 87, 236, .35);
 }
-.nav__mark img { width: auto; height: 20px; }
+.nav__mark img { width: 19px; height: auto; }
 .nav__links a {
   font-size: 14px; color: var(--muted);
   padding: 8px 14px; border-radius: 999px;
