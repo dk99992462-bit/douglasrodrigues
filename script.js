@@ -2,6 +2,22 @@
 (() => {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Pré-carregamento: some quando a página termina de carregar (mín. 0,7 s, máx. 4 s).
+  // Aparece só na primeira página da visita (sessionStorage).
+  const root = document.documentElement;
+  if (!root.classList.contains('is-loaded')) {
+    const inicio = performance.now();
+    const pronto = () => {
+      if (root.classList.contains('is-loaded')) return;
+      root.classList.add('is-loaded');
+      try { sessionStorage.setItem('dr-loaded', '1'); } catch (e) { /* navegação privada */ }
+    };
+    const aoCarregar = () => setTimeout(pronto, Math.max(0, 700 - (performance.now() - inicio)));
+    if (document.readyState === 'complete') aoCarregar();
+    else window.addEventListener('load', aoCarregar, { once: true });
+    setTimeout(pronto, 4000);
+  }
+
   const year = document.querySelector('[data-year]');
   if (year) year.textContent = new Date().getFullYear();
 

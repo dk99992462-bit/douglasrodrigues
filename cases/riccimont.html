@@ -12,10 +12,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=18">
-  <script>document.documentElement.classList.remove('no-js')</script>
+  <link rel="stylesheet" href="../styles.css?v=22">
+  <script>document.documentElement.classList.remove('no-js');try{if(sessionStorage.getItem('dr-loaded'))document.documentElement.classList.add('is-loaded')}catch(e){}</script>
 </head>
 <body>
+  <div class="preloader" aria-hidden="true">
+    <img class="preloader__logo" src="../assets/logo.png" width="595" height="529" alt="">
+    <span class="preloader__bar"><span></span></span>
+  </div>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="nav" aria-label="Navegação principal">
     <a class="nav__brand" href="../index.html" aria-label="Douglas Rodrigues, início">
@@ -90,6 +94,6 @@
       </div>
     </footer>
   </main>
-  <script src="../script.js?v=18" defer></script>
+  <script src="../script.js?v=22" defer></script>
 </body>
 </html>
