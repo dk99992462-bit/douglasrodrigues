@@ -41,3 +41,13 @@ Site estático (HTML + CSS + JS, sem build). Abra `index.html` no navegador ou p
 - Projetos: 2 colunas no tablet (601–860px) e 1 coluna no celular.
 - Mosaico "Sobre": 3 colunas a partir de 600px; abaixo disso só a coluna do meio.
 - 861–1200px: a foto do hero é deslocada para o rosto não ficar atrás do texto da direita.
+
+## Proposta comercial (`proposta/`)
+
+Modelo de proposta no visual do portfólio (estrutura inspirada em `ref proposta.png`). Fica em `/proposta/`, com `noindex` para não aparecer no Google.
+
+- **Dados do cliente:** edite o bloco `window.PROPOSTA` no topo de `proposta/index.html` (cliente, projeto, número, data de emissão, validade em dias, WhatsApp). A validade é calculada sozinha.
+- **Atalho:** `/proposta/?cliente=Nome%20da%20Marca` troca só o nome do cliente, sem editar o arquivo.
+- **Escopo, etapas, planos, condições e FAQ:** edite direto no HTML. Os valores dos planos são exemplos.
+- Os botões dos planos e "Aprovar pelo WhatsApp" abrem o WhatsApp com a mensagem pronta (proposta, cliente e plano).
+- "Salvar em PDF" abre a impressão do navegador com o FAQ aberto e sem menu.
