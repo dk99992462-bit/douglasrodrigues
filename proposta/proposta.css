@@ -68,7 +68,7 @@
 }
 .pp-hero__body { max-width: var(--max); width: 100%; margin: 0 auto; }
 .pp-hero__title {
-  margin-top: 20px; max-width: 12ch;
+  max-width: 12ch;
   font-size: clamp(46px, 8vw, 128px); line-height: .94; font-weight: 600; letter-spacing: -0.055em;
 }
 .pp-hero__title { overflow-wrap: break-word; }
