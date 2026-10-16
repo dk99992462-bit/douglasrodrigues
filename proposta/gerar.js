@@ -83,7 +83,6 @@
       projeto: String(f.get('projeto') || '').trim(),
       emissao: String(f.get('emissao') || ''),
       validadeDias: Number(f.get('validadeDias') || 0),
-      numero: String(f.get('numero') || '').trim(),
       qtd: qtd(),
       planos: lerPlanos()
     };
@@ -111,12 +110,10 @@
   const gerarLink = () => {
     const d = coletar();
     if (!validar(d)) return null;
-    if (!d.numero) {
-      const n = Number(ler(CONTADOR) || 1);
-      d.numero = `${String(n).padStart(3, '0')}/${d.emissao.slice(0, 4)}`;
-      form.elements.numero.value = d.numero;
-      gravar(CONTADOR, String(n + 1));
-    }
+    // número automático (001/2026, 002/2026...), contado neste navegador
+    const n = Number(ler(CONTADOR) || 1);
+    d.numero = `${String(n).padStart(3, '0')}/${d.emissao.slice(0, 4)}`;
+    gravar(CONTADOR, String(n + 1));
     const dados = {
       c: d.cliente, p: d.projeto, e: d.emissao, v: d.validadeDias, n: d.numero,
       pl: d.planos.map((p) => ({
@@ -170,17 +167,13 @@
   let r = null;
   try { r = JSON.parse(ler(RASCUNHO) || 'null'); } catch (e) { r = null; }
   if (r) {
-    ['cliente', 'projeto', 'emissao', 'validadeDias', 'numero'].forEach((k) => { if (r[k] != null) form.elements[k].value = r[k]; });
+    ['cliente', 'projeto', 'emissao', 'validadeDias'].forEach((k) => { if (r[k] != null) form.elements[k].value = r[k]; });
     const radio = form.querySelector(`input[name="qtd"][value="${r.qtd}"]`);
     if (radio) radio.checked = true;
   }
   if (!form.elements.emissao.value) {
     const h = new Date();
     form.elements.emissao.value = `${h.getFullYear()}-${String(h.getMonth() + 1).padStart(2, '0')}-${String(h.getDate()).padStart(2, '0')}`;
-  }
-  if (!form.elements.numero.value) {
-    const n = Number(ler(CONTADOR) || 1);
-    form.elements.numero.placeholder = `${String(n).padStart(3, '0')}/${new Date().getFullYear()} (automático)`;
   }
   montarPlanos(r ? r.planos : []);
 })();

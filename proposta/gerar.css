@@ -25,7 +25,7 @@
   border-radius: 28px; background: var(--paper); color: var(--ink);
 }
 
-.gp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.gp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .gp-field { display: grid; gap: 6px; font-size: 14px; font-weight: 500; color: var(--ink-muted); }
 .gp-field--wide { grid-column: 1 / -1; }
 .gp-field small { font-weight: 400; color: #8a867f; }
@@ -113,8 +113,6 @@
 }
 
 @media (max-width: 600px) {
-  .gp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .gp-grid .gp-field:last-child { grid-column: 1 / -1; }
   .gp-plan__body { grid-template-columns: minmax(0, 1fr); }
 }
 .gp-field[hidden] { display: none; }
