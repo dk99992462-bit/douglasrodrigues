@@ -51,3 +51,4 @@ Modelo de proposta no visual do portfólio (estrutura inspirada em `ref proposta
 - **Escopo, etapas, planos, condições e FAQ:** edite direto no HTML. Os valores dos planos são exemplos.
 - Os botões dos planos e "Aprovar pelo WhatsApp" abrem o WhatsApp com a mensagem pronta (proposta, cliente e plano).
 - "Salvar em PDF" abre a impressão do navegador com o FAQ aberto e sem menu.
+- **Interações:** a pilha de 5 projetos (seção "O projeto") traz para a frente o card sob o mouse; ao lado do escopo há um carrossel de um projeto por vez (`data-autoplay` em ms); "Marcas que já confiaram" usa o carrossel 3D curvo do modelo `carrossel-3d.html` (clique no card do centro abre o case).
