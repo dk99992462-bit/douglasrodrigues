@@ -10,6 +10,54 @@
   const url = new URLSearchParams(location.search);
   if (url.get('cliente')) P.cliente = url.get('cliente');
 
+  // ?d=... vem do gerador (gerar.html): cliente, serviço, datas e de 1 a 3 valores
+  let planos = null;
+  if (url.get('d')) {
+    try {
+      const b64 = url.get('d').replace(/-/g, '+').replace(/_/g, '/');
+      const bin = atob(b64 + '='.repeat((4 - b64.length % 4) % 4));
+      const d = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))));
+      if (d.c) P.cliente = d.c;
+      if (d.p) P.projeto = d.p;
+      if (d.e) P.emissao = d.e;
+      if (d.v) P.validadeDias = d.v;
+      if (d.n) P.numero = d.n;
+      if (Array.isArray(d.pl) && d.pl.length) planos = d.pl.slice(0, 3);
+    } catch (e) { /* link incompleto: mantém o modelo padrão */ }
+  }
+
+  const reais = (n) => n.toLocaleString('pt-BR', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+  const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const lista = document.querySelector('.pp-plans');
+  if (planos && lista) {
+    const seta = '<span class="btn__icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.8"/></svg></span>';
+    const n = planos.length;
+    lista.dataset.n = n;
+    lista.innerHTML = planos.map((p) => {
+      const hi = n === 1 || p.h;
+      const valor = Number(p.v) || 0, x = Math.max(1, Number(p.x) || 1);
+      const termos = x > 1 ? `ou ${x}x de R$ ${reais(Math.round(valor / x * 100) / 100)}` : 'pagamento único';
+      const botao = hi
+        ? `<a class="btn btn--primary" href="#" data-plano="${esc(p.t)}">${seta}${n === 1 ? 'Aprovar proposta' : 'Escolher ' + esc(p.t)}</a>`
+        : `<a class="btn btn--line" href="#" data-plano="${esc(p.t)}">Escolher ${esc(p.t)}</a>`;
+      return `<li class="pp-plan${hi ? ' pp-plan--hi' : ''} reveal">
+        ${hi && n > 1 ? '<p class="pp-plan__badge">Recomendado</p>' : ''}
+        <p class="pp-plan__name">${esc(p.t)}</p>
+        ${p.d ? `<p class="pp-plan__desc">${esc(p.d)}</p>` : ''}
+        <p class="pp-plan__price"><small>R$</small>${reais(valor)}</p>
+        <p class="pp-plan__terms">${termos}</p>
+        ${(p.i || []).length ? `<ul class="pp-plan__list">${p.i.map((it) => `<li>${esc(it)}</li>`).join('')}</ul>` : '<div class="pp-plan__spacer"></div>'}
+        ${botao}
+      </li>`;
+    }).join('');
+    // o observer de entrada já rodou: mostra os cards novos de imediato
+    lista.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-in'));
+    if (n === 1) {
+      const t = document.getElementById('inv-title');
+      if (t) t.innerHTML = 'O investimento <span class="serif accent">para o seu projeto.</span>';
+    }
+  }
+
   const fmt = (d) => d.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' }).replace(/\./g, '').replace(/ de /g, ' ');
   const emissao = P.emissao ? new Date(P.emissao + 'T12:00:00') : new Date();
   const validade = new Date(emissao);

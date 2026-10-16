@@ -1,0 +1,120 @@
+/* ==========================================================
+   Gerador de propostas — complementa ../styles.css.
+   Página escura com a logo e um card claro com o formulário.
+   ========================================================== */
+.gp {
+  --paper: #f1eee8;
+  --paper-2: #e6e2da;
+  --ink: #121214;
+  --ink-muted: #5f5c57;
+  --ink-line: rgba(18, 18, 20, .14);
+  min-height: 100svh;
+  padding: 0 16px 48px;
+  background: radial-gradient(60% 40% at 50% 0%, rgba(169, 47, 224, .28), transparent 70%), #08080a;
+}
+
+.gp-head { display: grid; justify-items: center; gap: 6px; padding: 44px 0 30px; text-align: center; }
+.gp-head__logo { width: 58px; height: auto; margin-bottom: 8px; }
+.gp-head__name { font-size: 15px; font-weight: 600; letter-spacing: .02em; color: var(--muted); }
+.gp-head__sub { font-size: clamp(34px, 6vw, 52px); font-weight: 600; letter-spacing: -0.045em; line-height: 1; }
+.gp-head__sub .serif { font-weight: 400; letter-spacing: -0.02em; }
+
+.gp-card {
+  max-width: 720px; margin: 0 auto;
+  padding: clamp(24px, 5vw, 48px) clamp(18px, 6vw, 64px);
+  border-radius: 28px; background: var(--paper); color: var(--ink);
+}
+
+.gp-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.gp-field { display: grid; gap: 6px; font-size: 14px; font-weight: 500; color: var(--ink-muted); }
+.gp-field--wide { grid-column: 1 / -1; }
+.gp-field small { font-weight: 400; color: #8a867f; }
+.gp-field input,
+.gp-field select,
+.gp-field textarea {
+  width: 100%; min-height: 48px; padding: 12px 14px;
+  font: inherit; font-size: 16px; font-weight: 500; color: var(--ink);
+  background: #fbfaf7; border: 1px solid var(--ink-line); border-radius: 12px;
+  transition: border-color .2s, box-shadow .2s;
+}
+.gp-field textarea { resize: vertical; line-height: 1.45; }
+.gp-field input:focus,
+.gp-field select:focus,
+.gp-field textarea:focus { outline: none; border-color: var(--grad-a); box-shadow: 0 0 0 3px rgba(169, 47, 224, .18); }
+.gp-field input[aria-invalid="true"] { border-color: #d0342c; }
+.gp-field--check { display: flex; align-items: center; gap: 10px; align-self: end; min-height: 48px; color: var(--ink); cursor: pointer; }
+.gp-field--check input { width: 20px; min-height: 0; height: 20px; padding: 0; accent-color: var(--grad-a); }
+
+/* sanfona da quantidade de valores */
+.gp-acc { margin-top: 28px; border: 1px solid var(--ink-line); border-radius: 16px; background: #fbfaf7; }
+.gp-acc summary {
+  list-style: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 16px 18px;
+}
+.gp-acc summary::-webkit-details-marker { display: none; }
+.gp-acc summary small { display: block; font-size: 13px; color: var(--ink-muted); }
+.gp-acc summary b { display: block; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; }
+.gp-acc summary::after,
+.gp-plan summary::after {
+  content: ""; flex: none; width: 10px; height: 10px; margin-right: 4px;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: translateY(-3px) rotate(45deg); transition: transform .3s var(--ease);
+}
+.gp-acc[open] summary::after,
+.gp-plan[open] summary::after { transform: translateY(2px) rotate(-135deg); }
+.gp-acc__opts { display: grid; gap: 8px; padding: 0 12px 12px; }
+.gp-acc__opts label { position: relative; display: block; cursor: pointer; }
+.gp-acc__opts input { position: absolute; opacity: 0; pointer-events: none; }
+.gp-acc__opts span {
+  display: block; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--ink-line);
+  font-size: 14px; color: var(--ink-muted); transition: border-color .2s, background .2s;
+}
+.gp-acc__opts span b { display: block; font-size: 16px; color: var(--ink); }
+.gp-acc__opts input:checked + span { border-color: var(--grad-a); background: rgba(169, 47, 224, .07); }
+.gp-acc__opts input:focus-visible + span { box-shadow: 0 0 0 3px rgba(169, 47, 224, .25); }
+
+/* blocos de cada valor */
+.gp-plans { display: grid; gap: 12px; margin-top: 12px; }
+.gp-plan { border: 1px solid var(--ink-line); border-radius: 16px; background: #fbfaf7; }
+.gp-plan summary {
+  list-style: none; cursor: pointer;
+  display: flex; align-items: center; gap: 12px; padding: 14px 18px;
+}
+.gp-plan summary::-webkit-details-marker { display: none; }
+.gp-plan__n {
+  display: grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--grad); color: var(--accent-ink); font-size: 13px; font-weight: 700;
+}
+.gp-plan__title { font-size: 17px; font-weight: 600; }
+.gp-plan__price { margin-left: auto; font-style: normal; font-size: 15px; color: var(--ink-muted); }
+.gp-plan__body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding: 4px 18px 18px; }
+
+.gp-error { margin-top: 18px; padding: 12px 14px; border-radius: 12px; background: #fde8e6; color: #9c2219; font-size: 14px; }
+
+.gp-actions { display: grid; gap: 10px; margin-top: 28px; }
+.gp-btn {
+  min-height: 54px; padding: 0 22px; border: 0; border-radius: 14px; cursor: pointer;
+  font: inherit; font-size: 15px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  transition: transform .25s var(--ease), box-shadow .25s, opacity .2s;
+}
+.gp-btn:hover { transform: translateY(-2px); }
+.gp-btn--primary { background: var(--grad); color: var(--accent-ink); box-shadow: 0 14px 34px -14px rgba(217, 87, 236, .8); }
+.gp-btn--dark { background: var(--ink); color: var(--paper); }
+.gp-btn--small { min-height: 48px; padding: 0 18px; font-size: 13px; background: var(--ink); color: var(--paper); border-radius: 12px; }
+
+.gp-result { margin-top: 20px; padding: 16px; border-radius: 16px; background: var(--paper-2); }
+.gp-result p { font-size: 13px; font-weight: 600; color: var(--ink-muted); margin-bottom: 8px; }
+.gp-result__row { display: flex; gap: 8px; }
+.gp-result__row input {
+  flex: 1; min-width: 0; min-height: 48px; padding: 0 12px;
+  font: inherit; font-size: 14px; color: var(--ink);
+  background: #fbfaf7; border: 1px solid var(--ink-line); border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+  .gp-grid { grid-template-columns: 1fr 1fr; }
+  .gp-grid .gp-field:last-child { grid-column: 1 / -1; }
+  .gp-plan__body { grid-template-columns: 1fr; }
+}
+.gp-field[hidden] { display: none; }

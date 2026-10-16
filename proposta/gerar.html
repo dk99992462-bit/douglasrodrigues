@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gerar proposta — Douglas Rodrigues</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0f0f10">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=22">
+  <link rel="stylesheet" href="gerar.css?v=2">
+</head>
+<body class="gp">
+  <!-- Gerador de propostas: preencha, clique em "Gerar proposta" e envie o link ao cliente.
+       Os dados vão no próprio link (parâmetro ?d=), lidos por proposta.js. -->
+  <header class="gp-head">
+    <img class="gp-head__logo" src="../assets/logo.png" width="595" height="529" alt="">
+    <p class="gp-head__name">Douglas Rodrigues</p>
+    <p class="gp-head__sub">Gerador de <span class="serif accent">propostas</span></p>
+  </header>
+
+  <main class="gp-card">
+    <form id="gp-form" novalidate>
+      <div class="gp-grid">
+        <label class="gp-field gp-field--wide">
+          <span>Nome do cliente</span>
+          <input name="cliente" type="text" placeholder="Ex.: Soldiers Nutrition" required autocomplete="off">
+        </label>
+        <label class="gp-field gp-field--wide">
+          <span>Serviço</span>
+          <input name="projeto" type="text" placeholder="Ex.: Página de vendas" required autocomplete="off">
+        </label>
+        <label class="gp-field">
+          <span>Data de envio</span>
+          <input name="emissao" type="date" required>
+        </label>
+        <label class="gp-field">
+          <span>Validade (dias)</span>
+          <input name="validadeDias" type="number" min="1" step="1" value="7" required>
+        </label>
+        <label class="gp-field">
+          <span>Nº da proposta</span>
+          <input name="numero" type="text" placeholder="001/2026" autocomplete="off">
+        </label>
+      </div>
+
+      <!-- Sanfona: quantos valores a proposta mostra -->
+      <details class="gp-acc" id="gp-qtd">
+        <summary>
+          <span><small>Valores na proposta</small><b data-qtd-label>1 valor</b></span>
+        </summary>
+        <div class="gp-acc__opts" role="radiogroup" aria-label="Quantidade de valores">
+          <label><input type="radio" name="qtd" value="1" checked><span><b>1 valor</b>Um único investimento</span></label>
+          <label><input type="radio" name="qtd" value="2"><span><b>2 valores</b>Duas opções lado a lado</span></label>
+          <label><input type="radio" name="qtd" value="3"><span><b>3 valores</b>Três planos, com um em destaque</span></label>
+        </div>
+      </details>
+
+      <div class="gp-plans" id="gp-plans"></div>
+
+      <p class="gp-error" id="gp-error" role="alert" hidden></p>
+
+      <div class="gp-actions">
+        <button class="gp-btn gp-btn--primary" type="submit">Gerar proposta</button>
+        <button class="gp-btn gp-btn--dark" type="button" id="gp-open">Acessar proposta</button>
+      </div>
+
+      <div class="gp-result" id="gp-result" hidden>
+        <p>Link da proposta</p>
+        <div class="gp-result__row">
+          <input id="gp-link" type="text" readonly aria-label="Link da proposta">
+          <button class="gp-btn gp-btn--small" type="button" id="gp-copy">Copiar</button>
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <template id="gp-plan-tpl">
+    <details class="gp-plan" open>
+      <summary><span class="gp-plan__n"></span><b class="gp-plan__title"></b><em class="gp-plan__price"></em></summary>
+      <div class="gp-plan__body">
+        <label class="gp-field">
+          <span>Nome do plano</span>
+          <input data-k="nome" type="text" autocomplete="off">
+        </label>
+        <label class="gp-field">
+          <span>Valor (R$)</span>
+          <input data-k="valor" type="text" inputmode="decimal" placeholder="3.000" autocomplete="off">
+        </label>
+        <label class="gp-field">
+          <span>Parcelar em até</span>
+          <select data-k="parcelas">
+            <option value="1">Sem parcelamento</option>
+            <option value="2">2x</option>
+            <option value="3" selected>3x</option>
+            <option value="4">4x</option>
+            <option value="5">5x</option>
+            <option value="6">6x</option>
+            <option value="10">10x</option>
+            <option value="12">12x</option>
+          </select>
+        </label>
+        <label class="gp-field gp-field--check">
+          <input data-k="destaque" type="radio" name="destaque">
+          <span>Destacar como recomendado</span>
+        </label>
+        <label class="gp-field gp-field--wide">
+          <span>Descrição curta</span>
+          <input data-k="desc" type="text" autocomplete="off">
+        </label>
+        <label class="gp-field gp-field--wide">
+          <span>O que está incluso <small>(um item por linha)</small></span>
+          <textarea data-k="itens" rows="5"></textarea>
+        </label>
+      </div>
+    </details>
+  </template>
+
+  <script src="gerar.js?v=2" defer></script>
+</body>
+</html>

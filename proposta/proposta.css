@@ -246,6 +246,12 @@
 .pp-plan--hi .pp-plan__list li::before { border-color: var(--grad-b); }
 .pp-plan__badge { position: absolute; top: 22px; right: 22px; padding: 4px 12px; border-radius: 999px; background: var(--grad); color: var(--accent-ink); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
 
+/* quantidade de valores vinda do gerador (1, 2 ou 3) */
+.pp-plans[data-n="1"] { grid-template-columns: minmax(0, 520px); justify-content: center; }
+.pp-plans[data-n="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 980px; margin-inline: auto; }
+.pp-plan__spacer { flex: 1; min-height: 28px; }
+@media (max-width: 760px) { .pp-plans[data-n="2"] { grid-template-columns: 1fr; max-width: 560px; } }
+
 .pp-terms { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
 .pp-terms li { padding: 20px 24px; border-radius: 18px; background: var(--paper-2); font-size: 15px; color: var(--ink-muted); }
 .pp-terms b { display: block; margin-bottom: 4px; color: var(--ink); font-weight: 600; }
