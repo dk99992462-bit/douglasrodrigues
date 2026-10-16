@@ -72,7 +72,7 @@
   font-size: clamp(46px, 8vw, 128px); line-height: .94; font-weight: 600; letter-spacing: -0.055em;
 }
 .pp-hero__title .serif { font-weight: 400; letter-spacing: -0.025em; display: inline-block; padding-bottom: .08em; }
-.pp-hero__rule { border: 0; height: 1px; background: rgba(255, 255, 255, .22); margin: clamp(28px, 4vw, 48px) 0; }
+.pp-hero__rule { border: 0; height: 1px; max-width: 897px; background: rgba(255, 255, 255, .22); margin: clamp(28px, 4vw, 48px) 0; }
 .pp-hero__foot { display: flex; justify-content: space-between; align-items: flex-start; gap: 32px; }
 .pp-hero__side { max-width: 400px; }
 .pp-hero__side p { font-size: clamp(16px, 1.35vw, 19px); line-height: 1.45; }
