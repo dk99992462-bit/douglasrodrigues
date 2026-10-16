@@ -151,25 +151,7 @@
   clip-path: polygon(0 0, 100% 0, 100% 100%, clamp(56px, 7vw, 100px) 100%);
 }
 
-.pp-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: clamp(48px, 6vw, 72px) 0 40px; }
-.pp-stat {
-  position: relative; overflow: hidden;
-  display: grid; justify-items: center; gap: 2px; text-align: center;
-  padding: clamp(32px, 4vw, 52px) 20px;
-  border-radius: 18px; border: 1px solid var(--line);
-  background: radial-gradient(70% 55% at 50% 115%, rgba(169, 47, 224, .5), transparent 70%), #0b0b0c;
-  font-size: 17px; color: var(--muted);
-}
-.pp-stat::after {
-  content: ""; position: absolute; left: 6%; right: 6%; bottom: 0; height: 2px;
-  background: var(--grad); box-shadow: 0 0 18px 2px rgba(255, 120, 246, .55);
-}
-.pp-stat b { font-size: clamp(30px, 3.8vw, 56px); font-weight: 600; letter-spacing: -0.04em; color: var(--text); line-height: 1.1; }
-.pp-stat--hi { background: var(--grad); border-color: transparent; color: rgba(255, 255, 255, .85); box-shadow: 0 30px 60px -25px rgba(217, 87, 236, .7); }
-.pp-stat--hi b { color: #fff; }
-.pp-stat--hi::after { display: none; }
-
-.pp-scope { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: start; margin-top: clamp(72px, 9vw, 130px); }
+.pp-scope { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: start; margin-top: clamp(48px, 6vw, 80px); }
 .pp-acc { display: grid; gap: 12px; }
 .pp-acc .label { margin-bottom: 10px; }
 .pp-acc__item { border: 1px solid var(--line); border-radius: 16px; background: #0b0b0c; transition: border-color .3s; }
@@ -348,7 +330,6 @@
   }
   .pp-hero__meta dd { font-size: 16px; }
   .pp-hero__meta dt { font-size: 12px; }
-  .pp-stats { grid-template-columns: 1fr; }
   .pp-steps { grid-template-columns: 1fr; }
   .pp-dark--notch::before { width: 40%; }
   .pp-sign { grid-template-columns: 1fr; }
@@ -363,5 +344,5 @@
   .reveal { opacity: 1 !important; transform: none !important; }
   .pp-hero__card { min-height: 0; padding-top: 80px; }
   .pp-slider { position: static; }
-  .pp-plan, .pp-step, .pp-stat, .pp-faq details { break-inside: avoid; }
+  .pp-plan, .pp-step, .pp-faq details { break-inside: avoid; }
 }
