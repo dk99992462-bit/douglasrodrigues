@@ -113,20 +113,20 @@
 }
 
 /* pilha de projetos: o card sob o mouse vem para a frente */
-.pp-stack { position: relative; aspect-ratio: 1 / .95; }
+.pp-stack { position: relative; aspect-ratio: 1 / 1.1; }
 .pp-stack__card {
-  position: absolute; width: 62%; left: var(--x); top: var(--y); z-index: var(--z, 1);
+  position: absolute; width: 54%; left: var(--x); top: var(--y); z-index: var(--z, 1);
   transform: rotate(var(--r)); transform-origin: 50% 60%;
   transition: transform .5s var(--ease), filter .4s, box-shadow .4s;
   border-radius: 16px; overflow: hidden; background: var(--ink);
   box-shadow: 0 30px 60px -30px rgba(18, 18, 20, .55);
 }
 .pp-stack__card img { width: 100%; height: auto; }
-.pp-stack__card:nth-child(1) { --x: 0%;  --y: 2%;  --r: -8deg; }
-.pp-stack__card:nth-child(2) { --x: 38%; --y: 0%;  --r: 7deg; }
-.pp-stack__card:nth-child(3) { --x: 19%; --y: 27%; --r: -2deg; --z: 2; }
-.pp-stack__card:nth-child(4) { --x: 1%;  --y: 52%; --r: 5deg; }
-.pp-stack__card:nth-child(5) { --x: 38%; --y: 50%; --r: -6deg; }
+.pp-stack__card:nth-child(1) { --x: 0%;  --y: 1%;  --r: -6deg; }
+.pp-stack__card:nth-child(2) { --x: 46%; --y: 3%;  --r: 5deg; }
+.pp-stack__card:nth-child(3) { --x: 23%; --y: 33%; --r: -1deg; --z: 2; }
+.pp-stack__card:nth-child(4) { --x: 0%;  --y: 62%; --r: 4deg; }
+.pp-stack__card:nth-child(5) { --x: 46%; --y: 64%; --r: -5deg; }
 .pp-stack:hover .pp-stack__card { filter: brightness(.82); }
 .pp-stack .pp-stack__card:hover {
   z-index: 10; filter: none;
