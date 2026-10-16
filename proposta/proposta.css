@@ -331,6 +331,11 @@
 }
 @media (max-width: 640px) {
   .pp-hero__card { padding-bottom: 40px; min-height: 92svh; }
+  .pp-hero__art img {
+    width: 68%; height: auto; aspect-ratio: 3 / 4; opacity: .7;
+    -webkit-mask-image: linear-gradient(205deg, #000 35%, transparent 80%);
+            mask-image: linear-gradient(205deg, #000 35%, transparent 80%);
+  }
   .pp-hero__meta {
     position: static; clip-path: none; border-radius: 0;
     justify-content: space-between; gap: 12px; padding: 22px 4px 4px;
