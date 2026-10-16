@@ -113,8 +113,8 @@
 }
 
 @media (max-width: 600px) {
-  .gp-grid { grid-template-columns: 1fr 1fr; }
+  .gp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .gp-grid .gp-field:last-child { grid-column: 1 / -1; }
-  .gp-plan__body { grid-template-columns: 1fr; }
+  .gp-plan__body { grid-template-columns: minmax(0, 1fr); }
 }
 .gp-field[hidden] { display: none; }
