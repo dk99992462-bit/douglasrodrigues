@@ -340,6 +340,7 @@
   .pp-steps { grid-template-columns: minmax(0, 1fr); }
   .pp-dark--notch::before { width: 40%; }
   .pp-sign { grid-template-columns: minmax(0, 1fr); }
+  .carrossel { --cw: 80vw; }
   .pp-faq details p { padding-right: 0; }
 }
 
