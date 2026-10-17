@@ -86,11 +86,18 @@
 
   const print = document.querySelector('[data-print]');
   if (print) print.addEventListener('click', () => {
-    document.querySelectorAll('details').forEach((d) => { d.open = true; });
+    document.querySelectorAll('details').forEach((d) => { d.removeAttribute('name'); d.open = true; });
     document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-in'));
     window.print();
   });
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Escopo: abre um item por vez (atributo name nos <details>; aqui o reforço para navegadores antigos)
+  document.querySelectorAll('.pp-acc__item').forEach((item, _, todos) => {
+    item.addEventListener('toggle', () => {
+      if (item.open) todos.forEach((o) => { if (o !== item && o.open) o.open = false; });
+    });
+  });
 
   // Carrossel de um projeto por vez (seção do escopo)
   document.querySelectorAll('[data-slider]').forEach((root) => {
