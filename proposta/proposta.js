@@ -1,6 +1,6 @@
 // Modelo de proposta: preenche os campos [data-p] com window.PROPOSTA,
 // monta os links do WhatsApp e o botão de salvar em PDF.
-(() => {
+(async () => {
   const P = Object.assign({
     cliente: 'Nome do Cliente', projeto: 'Identidade Visual', numero: '001/2026',
     emissao: '', validadeDias: 15, whatsapp: '5511919386035'
@@ -11,19 +11,31 @@
   if (url.get('cliente')) P.cliente = url.get('cliente');
 
   // ?d=... vem do gerador (gerar.html): cliente, serviço, datas e de 1 a 3 valores
-  let planos = null;
-  if (url.get('d')) {
+  // Link curto /p/<id>: os dados vêm do servidor (/api/proposta), gravados pelo gerador
+  let planos = null, dados = null, naoEncontrada = false;
+  const curto = location.pathname.match(/^\/p\/([a-z2-9]{6})\/?$/);
+  if (curto) {
+    try {
+      const r = await fetch(`/api/proposta?id=${curto[1]}`);
+      if (r.ok) dados = await r.json(); else naoEncontrada = true;
+    } catch (e) { naoEncontrada = true; }
+  } else if (url.get('d')) {
     try {
       const b64 = url.get('d').replace(/-/g, '+').replace(/_/g, '/');
       const bin = atob(b64 + '='.repeat((4 - b64.length % 4) % 4));
-      const d = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))));
+      dados = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))));
+    } catch (e) { /* link incompleto: mantém o modelo padrão */ }
+  }
+  if (dados) {
+    try {
+      const d = dados;
       if (d.c) P.cliente = d.c;
       if (d.p) P.projeto = d.p;
       if (d.e) P.emissao = d.e;
       if (d.v) P.validadeDias = d.v;
       if (d.n) P.numero = d.n;
       if (Array.isArray(d.pl) && d.pl.length) planos = d.pl.slice(0, 3);
-    } catch (e) { /* link incompleto: mantém o modelo padrão */ }
+    } catch (e) { /* dados incompletos: mantém o modelo padrão */ }
   }
 
   const reais = (n) => n.toLocaleString('pt-BR', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
@@ -72,6 +84,13 @@
     if (v != null) el.textContent = v;
   });
   document.title = `Proposta ${P.numero} · ${P.cliente} — Douglas Rodrigues`;
+
+  if (naoEncontrada) {
+    const t = document.getElementById('pp-title');
+    if (t) t.innerHTML = 'Proposta <span class="serif accent">não encontrada.</span>';
+    document.title = 'Proposta não encontrada — Douglas Rodrigues';
+  }
+  document.documentElement.classList.remove('pp-wait');
 
   const whats = (plano) => {
     const msg = `Olá, Douglas! Quero aprovar a proposta ${P.numero} (${P.projeto} para ${P.cliente})` +

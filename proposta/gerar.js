@@ -106,8 +106,18 @@
     return !faltando.length;
   };
 
-  // dados -> link curto o bastante para WhatsApp (JSON em base64 seguro para URL)
-  const gerarLink = () => {
+  // dados -> link curto: os dados ficam guardados no servidor (/api/proposta) e o link vira /p/<id>.
+  // Se o servidor não responder, cai no link longo com os dados embutidos (?d=), que também funciona.
+  const linkLongo = (dados) => {
+    const bytes = new TextEncoder().encode(JSON.stringify(dados));
+    let bin = ''; bytes.forEach((b) => { bin += String.fromCharCode(b); });
+    const b64 = btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    const url = new URL('./', location.href);
+    url.searchParams.set('d', b64);
+    return url.href;
+  };
+
+  const gerarLink = async () => {
     const d = coletar();
     if (!validar(d)) return null;
     // número automático (001/2026, 002/2026...), contado neste navegador
@@ -121,13 +131,30 @@
         i: p.itens.split('\n').map((s) => s.trim()).filter(Boolean)
       }))
     };
-    const bytes = new TextEncoder().encode(JSON.stringify(dados));
-    let bin = ''; bytes.forEach((b) => { bin += String.fromCharCode(b); });
-    const b64 = btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-    const url = new URL('./', location.href);
-    url.searchParams.set('d', b64);
     salvarRascunho();
-    return url.href;
+    try {
+      const r = await fetch('/api/proposta', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ dados })
+      });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const { id } = await r.json();
+      return `${location.origin}/p/${id}`;
+    } catch (e) {
+      return linkLongo(dados);
+    }
+  };
+
+  // evita gerar duas vezes ao mesmo tempo e mostra que está salvando
+  const botaoGerar = form.querySelector('[type="submit"]');
+  let gerando = null;
+  const obterLink = async () => {
+    if (linkInput.value) return linkInput.value;
+    if (gerando) return gerando;
+    botaoGerar.disabled = true; botaoGerar.textContent = 'Gerando…';
+    gerando = gerarLink().finally(() => { botaoGerar.disabled = false; botaoGerar.textContent = 'Gerar proposta'; gerando = null; });
+    const link = await gerando;
+    if (link) { linkInput.value = link; result.hidden = false; }
+    return link;
   };
 
   // eventos
@@ -141,17 +168,16 @@
     if (e.target.hasAttribute('aria-invalid')) e.target.removeAttribute('aria-invalid');
     salvarRascunho();
   });
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const link = gerarLink();
-    if (!link) return;
-    linkInput.value = link;
-    result.hidden = false;
-    linkInput.select();
+    if (await obterLink()) linkInput.select();
   });
-  document.getElementById('gp-open').addEventListener('click', () => {
-    const link = linkInput.value || gerarLink();
-    if (link) { linkInput.value = link; result.hidden = false; window.open(link, '_blank', 'noopener'); }
+  document.getElementById('gp-open').addEventListener('click', async () => {
+    // abre a aba já no clique (senão o navegador bloqueia como pop-up) e carrega o link quando ficar pronto
+    const aba = linkInput.value ? null : window.open('', '_blank');
+    const link = await obterLink();
+    if (!link) { if (aba) aba.close(); return; }
+    if (aba) aba.location.href = link; else window.open(link, '_blank', 'noopener');
   });
   document.getElementById('gp-copy').addEventListener('click', async (e) => {
     try { await navigator.clipboard.writeText(linkInput.value); }
