@@ -1,0 +1,169 @@
+{
+  "empresa": "ZSZ Advogados",
+  "dominio": "zszadvogados.com.br",
+  "data": "2026-11-02",
+  "whatsapp": "5511919386035",
+
+  "hero": {
+    "rotulo": "Diagnóstico de conversão, prova e velocidade",
+    "titulo": ["Quinze áreas de atuação.", "Uma única mensagem no WhatsApp."],
+    "texto": "Mais de **três décadas** em Direito Imobiliário, dois escritórios e uma equipe com OAB e currículo na página. O site aparece bem no Google e já mede anúncio pago. Mas todos os botões \"Fale Conosco\" abrem a mesma conversa, sobre regularizar imóvel em São Paulo, e a página leva **18,9 s** para mostrar a imagem principal no celular.",
+    "metricas": [
+      { "valor": "15", "texto": "botões \"Fale Conosco\" das áreas abrem a mesma mensagem sobre São Paulo.", "tom": "ruim" },
+      { "valor": "18,9", "unidade": "s", "texto": "até a imagem principal aparecer no celular, segundo o Google.", "tom": "ruim" },
+      { "valor": "40", "texto": "de 100 na nota de desempenho no celular.", "tom": "ruim" },
+      { "valor": "100", "texto": "de 100 em busca no Google. A base técnica é boa.", "tom": "bom" }
+    ]
+  },
+
+  "hoje": {
+    "rotulo": "Como vocês estão hoje",
+    "titulo": ["O site não está quebrado.", "Ele só não fecha a conta."],
+    "texto": [
+      "A **ZSZ Advogados** atende em Águas de Lindóia e na Av. Paulista, em São Paulo, com foco em Direito Imobiliário: usucapião, retificação de área, imóveis rurais, locações e mais onze frentes.",
+      "A experiência está na página: cada advogado aparece com número da OAB, formação e trajetória. O blog está ativo, com artigos recentes. O que trava não é a reputação. É o caminho entre a visita e a conversa."
+    ],
+    "notas": { "desempenho": 40, "acessibilidade": 85, "praticas": 100, "seo": 100 },
+    "depois": "O Google deu nota 100 em busca e em boas práticas. O site já tem Google Ads, Analytics e Tag Manager instalados, ou seja, há visita paga chegando. Por isso cada segundo de espera e cada botão desalinhado custam dinheiro.",
+    "medicao": {
+      "texto": "Leitura direta do código da página no ar e teste do Google no celular (PageSpeed Insights), em 02/11/2026.",
+      "linhas": [
+        ["Links para o WhatsApp na página", "29"],
+        ["Números de WhatsApp usados", "1 · (11) 94549-8633", "medio"],
+        ["Formulários na página inicial", "0", "ruim"],
+        ["Avaliações ou depoimentos de clientes", "nenhum", "ruim"],
+        ["Mapa do site (sitemap)", "existe", "bom"],
+        ["Tag do Google Ads", "instalada", "bom"],
+        ["Imagem de prévia do link", "o ícone do site", "medio"]
+      ]
+    }
+  },
+
+  "frentes": [
+    {
+      "kicker": "O buraco mais caro",
+      "titulo": ["Cada área tem seu cliente.", "O botão fala com todos igual."],
+      "texto": "A página lista quinze áreas, cada uma com um botão \"Fale Conosco\". Todos levam ao mesmo WhatsApp, com a mesma frase pronta. Quem procura ajuda com locação, divórcio ou fazenda chega dizendo outra coisa.",
+      "achados": [
+        {
+          "prioridade": "alta",
+          "titulo": "Todos os botões enviam \"Desejo saber mais sobre regularizar imóveis em São Paulo\".",
+          "texto": "É a mesma mensagem para usucapião, locações, família e sucessões, internacional e imóveis rurais. A conversa começa no assunto errado, e o atendimento precisa perguntar de novo o que a pessoa quer.",
+          "dados": [
+            ["Botões \"Fale Conosco\" nas áreas", "15"],
+            ["Mensagens diferentes", "1", "ruim"],
+            ["A mensagem cita", "São Paulo · regularização"]
+          ],
+          "acao": "Escrevo uma mensagem pronta para cada área, já com o assunto da pessoa. A conversa chega organizada e mais fácil de responder."
+        },
+        {
+          "prioridade": "alta",
+          "titulo": "O escritório de Águas de Lindóia não recebe WhatsApp pelo site.",
+          "texto": "O site mostra o celular (19) 9 9995-6065, mas só como ligação. Todo WhatsApp vai para o número de São Paulo, mesmo quando o cliente é do interior. Pode ser uma escolha do escritório, e isso eu confirmo com vocês antes.",
+          "dados": [
+            ["WhatsApp de São Paulo", "(11) 94549-8633", "bom"],
+            ["Celular de Águas de Lindóia", "só ligação", "ruim"],
+            ["Escolha da cidade no contato", "não existe", "ruim"]
+          ],
+          "acao": "Deixo o visitante escolher a unidade antes de abrir o WhatsApp. Cada escritório recebe os próprios contatos."
+        },
+        {
+          "prioridade": "media",
+          "titulo": "No celular, não há botão de contato fixo.",
+          "texto": "A página tem cerca de 13 telas de altura no celular. Depois da primeira tela, quem quer falar com vocês precisa achar o próximo \"Fale Conosco\" no meio do conteúdo. O formulário existe, mas só na página de contato.",
+          "dados": [
+            ["Altura da página no celular", "≈ 13 telas"],
+            ["Botão fixo na tela", "não", "ruim"],
+            ["Formulário na página inicial", "não", "ruim"]
+          ],
+          "acao": "Coloco um botão de WhatsApp fixo no celular e um formulário curto no fim da página inicial."
+        }
+      ]
+    },
+    {
+      "kicker": "A prova que não aparece",
+      "titulo": ["A experiência está lá.", "A voz do cliente, não."],
+      "texto": "A página explica bem quem são os advogados. Mas, para quem tem um problema com imóvel, a pergunta é outra: alguém como eu já resolveu isso aqui?",
+      "achados": [
+        {
+          "prioridade": "alta",
+          "titulo": "O site não mostra nenhuma avaliação de cliente.",
+          "texto": "Não há nota do Google, depoimento nem caso resolvido na página inicial. Toda a confiança depende do texto que o próprio escritório escreve sobre si.",
+          "dados": [
+            ["Avaliações do Google na página", "0", "ruim"],
+            ["Depoimentos", "0", "ruim"],
+            ["Advogados com OAB e currículo", "4", "bom"]
+          ],
+          "acao": "Mostro a nota e as avaliações do Google na página, dentro das regras de publicidade da OAB."
+        },
+        {
+          "prioridade": "media",
+          "titulo": "O link enviado no WhatsApp mostra só o ícone do site.",
+          "texto": "A imagem de prévia configurada é o favicon. Quando alguém indica o escritório para um amigo, o link chega com um quadradinho no lugar de uma imagem da marca.",
+          "dados": [
+            ["Imagem de prévia do link", "ícone (favicon)", "medio"],
+            ["Indicação é o principal canal de advocacia", "sim"]
+          ],
+          "acao": "Crio uma imagem de prévia com a marca, as duas cidades e a especialidade em imóveis."
+        }
+      ]
+    },
+    {
+      "kicker": "O que demora e o que falta",
+      "titulo": ["O texto aparece em 2 segundos.", "A imagem, em quase 19."],
+      "texto": "No teste do Google no celular, o primeiro conteúdo surge rápido. Mas a imagem principal demora muito, e a página trava enquanto carrega.",
+      "achados": [
+        {
+          "prioridade": "alta",
+          "titulo": "A imagem principal leva 18,9 s para aparecer no celular.",
+          "texto": "A página pesa 4,1 MB. Só as imagens poderiam ficar 1,6 MB mais leves sem perder qualidade. Durante quase 19 segundos, quem chegou pelo anúncio vê a página incompleta.",
+          "dados": [
+            ["Imagem principal aparece em", "18,9 s", "ruim"],
+            ["Primeiro conteúdo em", "2,3 s", "medio"],
+            ["Peso total da página", "4,1 MB", "ruim"],
+            ["Economia possível nas imagens", "1,6 MB"]
+          ],
+          "acao": "Otimizo as imagens e faço a imagem principal carregar antes do resto."
+        },
+        {
+          "prioridade": "media",
+          "titulo": "A página fica travada por mais de 1 segundo.",
+          "texto": "Scripts e estilos carregados no começo atrasam a página em quase 2 segundos, e o celular fica 1,2 s sem responder ao toque.",
+          "dados": [
+            ["Tempo travada (bloqueio)", "1.230 ms", "ruim"],
+            ["Atraso por arquivos que bloqueiam", "≈ 1,9 s", "medio"],
+            ["Nota de desempenho no celular", "40", "ruim"]
+          ],
+          "acao": "Adio o que não precisa carregar na abertura e reduzo o que o celular processa no início."
+        }
+      ]
+    }
+  ],
+
+  "comecar": {
+    "rotulo": "Por onde começar",
+    "titulo": ["Primeiro a conversa certa.", "Depois a velocidade."],
+    "texto": "Começo pelo que mexe com o contato hoje, porque o anúncio já está trazendo gente. A velocidade vem logo em seguida.",
+    "cartao": {
+      "rotulo": "Frente imediata",
+      "titulo": "Fazer cada visita virar a conversa certa.",
+      "itens": [
+        "Uma mensagem de WhatsApp para cada área de atuação.",
+        "Escolha da unidade: São Paulo ou Águas de Lindóia.",
+        "Botão de WhatsApp fixo no celular.",
+        "Imagem principal leve, aparecendo em poucos segundos."
+      ],
+      "nota": "Tudo isso aproveita o que vocês já têm: três décadas de experiência, uma equipe apresentada com transparência e anúncio rodando."
+    }
+  },
+
+  "resumo": {
+    "rotulo": "Resumo",
+    "titulo": ["O escritório já tem história.", "O site só precisa abrir a porta."],
+    "texto": [
+      "A ZSZ tem especialização clara, dois escritórios, equipe com OAB na página e nota máxima do Google em busca. O que falta é a conversa começar no assunto certo e a página abrir rápido para quem chega pelo anúncio.",
+      "Nada neste diagnóstico é opinião sobre gosto ou cor. Cada número foi medido no site no ar e pode ser conferido."
+    ],
+    "cta": "Conversar sobre o plano"
+  }
+}
