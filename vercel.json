@@ -1,5 +1,12 @@
 {
   "rewrites": [
-    { "source": "/p/:id", "destination": "/proposta/index.html" }
+    {
+      "source": "/p/:id",
+      "destination": "/proposta/index.html"
+    },
+    {
+      "source": "/d/:nome",
+      "destination": "/diagnostico/index.html"
+    }
   ]
 }

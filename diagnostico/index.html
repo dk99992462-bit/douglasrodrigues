@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js dg-wait">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diagnóstico — Douglas Rodrigues</title>
+  <meta name="description" content="Diagnóstico de conversão, prova e velocidade — Douglas Rodrigues.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0f0f10">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=22">
+  <link rel="stylesheet" href="/diagnostico/diagnostico.css?v=2">
+  <script>document.documentElement.classList.remove('no-js');try{if(sessionStorage.getItem('dr-loaded'))document.documentElement.classList.add('is-loaded')}catch(e){}</script>
+</head>
+<body class="dg">
+  <!-- ======================================================
+       TEMPLATE DE DIAGNÓSTICO
+       O conteúdo vem de /diagnostico/dados/<nome>.json e é montado por diagnostico.js.
+       Link do cliente: /d/<nome>   (ex.: /d/exemplo -> dados/exemplo.json)
+       Para um novo diagnóstico: copie dados/exemplo.json, renomeie e troque as informações.
+       ====================================================== -->
+  <div class="preloader" aria-hidden="true">
+    <img class="preloader__logo" src="/assets/logo.png" width="595" height="529" alt="">
+    <span class="preloader__bar"><span></span></span>
+  </div>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="dg-top">
+    <a class="nav__brand" href="/" aria-label="Douglas Rodrigues, ir para o portfólio">
+      <span class="nav__mark" aria-hidden="true"><img src="/assets/logo.png" width="595" height="529" alt=""></span>
+      <span>Douglas Rodrigues</span>
+    </a>
+    <p class="dg-site"><span class="dg-site__dot" aria-hidden="true"></span><span data-dg="dominio">site-do-cliente.com.br</span></p>
+  </header>
+
+  <main id="conteudo"></main>
+
+  <footer class="footer dg-footer">
+    <div class="wrap">
+      <div class="footer__row">
+        <p>Diagnóstico de <span data-dg="dominio">site-do-cliente.com.br</span> · <span data-dg="data">data</span></p>
+        <p>Douglas Rodrigues · Design &amp; Direção de Arte</p>
+      </div>
+      <p class="footer__name" aria-hidden="true">Douglas Rodrigues</p>
+    </div>
+  </footer>
+
+  <script src="/script.js?v=22" defer></script>
+  <script src="/diagnostico/diagnostico.js?v=1" defer></script>
+</body>
+</html>

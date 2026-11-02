@@ -1,0 +1,144 @@
+{
+  "empresa": "Nome da Empresa",
+  "dominio": "sitedocliente.com.br",
+  "data": "2026-11-02",
+  "whatsapp": "5511919386035",
+
+  "hero": {
+    "rotulo": "Diagnóstico de conversão, prova e velocidade",
+    "titulo": ["O site recebe a visita.", "Mas não convida a ficar."],
+    "texto": "Nota **4,9 no Google**, com 312 avaliações. O site carrega rápido no computador e já tem botão de WhatsApp. Mas o botão principal fica escondido no celular, as avaliações não aparecem na página e a foto de abertura demora a carregar.",
+    "metricas": [
+      { "valor": "1", "texto": "botão de contato visível no celular, só no fim da página.", "tom": "ruim" },
+      { "valor": "312", "texto": "avaliações 4,9 no Google que o site não mostra.", "tom": "bom" },
+      { "valor": "0", "texto": "depoimentos com nome e foto na página.", "tom": "ruim" },
+      { "valor": "8,4", "unidade": "s", "texto": "até a foto principal aparecer no celular, segundo o Google.", "tom": "ruim" }
+    ]
+  },
+
+  "hoje": {
+    "rotulo": "Como vocês estão hoje",
+    "titulo": ["O site não está quebrado.", "Ele só não fecha a conta."],
+    "texto": [
+      "A **Nome da Empresa** atende em São Paulo e tem uma reputação forte: 312 avaliações com nota 4,9 no Google.",
+      "O problema não é o que vocês oferecem. É o caminho que o visitante percorre até falar com vocês."
+    ],
+    "notas": { "desempenho": 58, "acessibilidade": 84, "praticas": 96, "seo": 92 },
+    "depois": "O servidor responde rápido e o site já aparece bem no Google. Este diagnóstico não é sobre refazer tudo: são três frentes pontuais, em ordem de impacto.",
+    "medicao": {
+      "texto": "Leitura do site no ar, teste do Google no celular (PageSpeed Insights) e perfil do Google do próprio negócio.",
+      "linhas": [
+        ["Botões de contato na página", "1"],
+        ["Formulários", "0", "ruim"],
+        ["Avaliações no Google", "312 · 4,9", "bom"],
+        ["Avaliações mostradas no site", "nenhuma", "ruim"],
+        ["Imagem de prévia no WhatsApp", "não existe", "ruim"],
+        ["Cadeado (HTTPS)", "ativo", "bom"]
+      ]
+    }
+  },
+
+  "frentes": [
+    {
+      "kicker": "O buraco mais caro",
+      "titulo": ["O visitante quer falar.", "O botão não aparece."],
+      "texto": "Todo contato passa pelo WhatsApp. Se o botão demora a aparecer, a visita que chegou interessada vai embora sem falar com ninguém.",
+      "achados": [
+        {
+          "prioridade": "alta",
+          "titulo": "No celular, o botão de WhatsApp só aparece no fim da página.",
+          "texto": "Quem abre o site pelo celular precisa rolar seis telas até achar como falar com vocês. A maioria desiste antes.",
+          "dados": [
+            ["Botão no topo (celular)", "não", "ruim"],
+            ["Telas até o botão", "6"],
+            ["Botão fixo na tela", "não", "ruim"]
+          ],
+          "acao": "Coloco um botão de WhatsApp fixo no celular e um chamado claro logo na primeira tela."
+        },
+        {
+          "prioridade": "media",
+          "titulo": "Quem não usa WhatsApp não tem outro caminho.",
+          "texto": "Não há formulário no site. Quem prefere deixar o contato com calma fica sem opção.",
+          "dados": [
+            ["Formulários", "0", "ruim"],
+            ["E-mail visível", "só no rodapé"]
+          ],
+          "acao": "Crio um formulário curto: nome, telefone e o que a pessoa precisa."
+        }
+      ]
+    },
+    {
+      "kicker": "A prova que não aparece",
+      "titulo": ["A reputação existe.", "O site esconde."],
+      "texto": "As avaliações do Google são o ativo mais valioso da empresa, e hoje elas não aparecem na página.",
+      "achados": [
+        {
+          "prioridade": "alta",
+          "titulo": "As 312 avaliações do Google não estão no site.",
+          "texto": "O visitante não vê a nota 4,9 nem o que os clientes escrevem. A confiança que existe no Google não chega à página.",
+          "dados": [
+            ["Avaliações no Google", "312", "bom"],
+            ["Nota no Google", "4,9", "bom"],
+            ["Avaliações no site", "0", "ruim"]
+          ],
+          "acao": "Mostro a nota e as avaliações reais do Google, com nome e data, atualizando sozinhas."
+        }
+      ]
+    },
+    {
+      "kicker": "O que demora e o que falta",
+      "titulo": ["O servidor é rápido.", "A primeira imagem é lenta."],
+      "texto": "A primeira impressão acontece nos primeiros segundos. Uma imagem pesada deixa a tela vazia justamente nessa hora.",
+      "achados": [
+        {
+          "prioridade": "alta",
+          "titulo": "A foto principal leva 8,4 s para aparecer no celular.",
+          "texto": "O texto aparece rápido, mas a imagem de abertura pesa demais. Nesse tempo, a página parece incompleta.",
+          "dados": [
+            ["Foto principal aparece em", "8,4 s", "ruim"],
+            ["Peso da página", "4,1 MB", "medio"],
+            ["Nota de desempenho no celular", "58", "medio"]
+          ],
+          "acao": "Otimizo as imagens e faço a foto principal carregar antes do resto."
+        },
+        {
+          "prioridade": "media",
+          "titulo": "O link enviado no WhatsApp vai sem imagem.",
+          "texto": "Quando alguém compartilha o site, aparece só um link cinza. É a primeira impressão de quem recebe uma indicação.",
+          "dados": [
+            ["Imagem de prévia do link", "não existe", "ruim"],
+            ["Ano no rodapé", "2024", "medio"]
+          ],
+          "acao": "Crio a imagem de prévia com a marca e atualizo os detalhes que fazem o site parecer parado."
+        }
+      ]
+    }
+  ],
+
+  "comecar": {
+    "rotulo": "Por onde começar",
+    "titulo": ["Primeiro o contato.", "Depois a prova."],
+    "texto": "Começo pelo que pode estar custando clientes hoje. A velocidade vem logo em seguida.",
+    "cartao": {
+      "rotulo": "Frente imediata",
+      "titulo": "Parar de perder contato.",
+      "itens": [
+        "Botão de WhatsApp fixo e visível no celular.",
+        "Formulário curto como segundo caminho.",
+        "Avaliações do Google na página.",
+        "Foto principal leve no celular."
+      ],
+      "nota": "Tudo isso aproveita o que vocês já têm: a reputação, o tráfego e o site no ar."
+    }
+  },
+
+  "resumo": {
+    "rotulo": "Resumo",
+    "titulo": ["A empresa já convence.", "O site só precisa mostrar."],
+    "texto": [
+      "São 312 avaliações e nota 4,9 no Google. A reputação está pronta, e o site é que precisa contar essa história.",
+      "Nada neste diagnóstico é opinião sobre gosto ou cor. Cada número foi medido no site no ar e pode ser conferido."
+    ],
+    "cta": "Conversar sobre o plano"
+  }
+}

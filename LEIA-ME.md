@@ -54,3 +54,11 @@ Modelo de proposta no visual do portfólio (estrutura inspirada em `ref proposta
 - **Interações:** a pilha de 5 projetos (seção "O projeto") traz para a frente o card sob o mouse; ao lado do escopo há um carrossel de um projeto por vez (`data-autoplay` em ms); "Marcas que já confiaram" usa o carrossel 3D curvo do modelo `carrossel-3d.html` (clique no card do centro abre o case).
 - **Gerador (`proposta/gerar.html`):** formulário com cliente, serviço, data de envio, validade e uma sanfona para escolher 1, 2 ou 3 valores (nome, valor, parcelamento, descrição, itens e qual fica em destaque). "Gerar proposta" cria o link `proposta/?d=...` com os dados embutidos; "Acessar proposta" abre o link. O rascunho fica salvo no navegador.
 - **Link curto:** o gerador salva os dados no Vercel Blob (store `propostas`, via `api/proposta.js`) e devolve `douglasrodrigues.vercel.app/p/<código>`; `vercel.json` reescreve `/p/:id` para a página da proposta. Se o servidor falhar, o gerador usa o link longo `?d=`, que continua funcionando.
+
+## Diagnóstico (`diagnostico/`)
+
+Template de diagnóstico para prospecção, no visual do portfólio. Link do cliente: `/d/<nome>`, que carrega `diagnostico/dados/<nome>.json` (sem nome, abre o exemplo).
+
+- **Novo diagnóstico:** copie `diagnostico/dados/exemplo.json`, renomeie (ex.: `clinica-x.json`, só letras minúsculas, números e hífen) e troque as informações. O link fica `/d/clinica-x`.
+- **Campos:** empresa, domínio, data, WhatsApp; `hero` (título em 2 linhas, texto e 4 números com `tom` ruim/bom/medio/neutro); `hoje` (texto, notas do PageSpeed 0–100, bloco "Como foi medido"); `frentes` (cada uma com achados: prioridade alta/media/baixa, título, texto, dados `[rótulo, valor, tom]` e "O que eu faço"); `comecar` (lista de prioridades); `resumo` (fechamento e botão do WhatsApp).
+- Nos textos, `**assim**` vira negrito. A segunda linha de cada título sai em serifa com o degradê.
