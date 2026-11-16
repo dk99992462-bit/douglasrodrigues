@@ -1,0 +1,166 @@
+{
+  "empresa": "Dra. Alexsandra Silva Odontologia",
+  "dominio": "alexsandraodontologia.com.br",
+  "data": "2026-11-16",
+  "whatsapp": "5511919386035",
+
+  "hero": {
+    "rotulo": "Diagnóstico de conversão, prova e velocidade",
+    "titulo": ["Os pacientes já recomendam.", "O site precisa acompanhar."],
+    "texto": "Mais de **10 anos** de clínica na Bela Vista, avaliações reais do Google e tecnologia que pouca clínica do bairro tem: scanner iTero, Light Touch e diagnóstico com IA. Mas a página inicial pesa **16 MB**, não tem menu no celular e não diz ao Google que é uma clínica odontológica em São Paulo.",
+    "metricas": [
+      { "valor": "16", "unidade": "MB", "texto": "de peso na página inicial. O recomendado é até 2 MB.", "tom": "ruim" },
+      { "valor": "10,5", "unidade": "s", "texto": "até a maior imagem aparecer, medido com internet rápida.", "tom": "ruim" },
+      { "valor": "0", "texto": "itens de menu no celular. No computador são quatro.", "tom": "ruim" },
+      { "valor": "11", "texto": "avaliações reais do Google já aparecem na página.", "tom": "bom" }
+    ]
+  },
+
+  "hoje": {
+    "rotulo": "Como vocês estão hoje",
+    "titulo": ["A marca é bonita.", "O caminho até o WhatsApp, não."],
+    "texto": [
+      "A **clínica da Dra. Alexsandra Silva** atende na Rua Itapeva, 490, na Bela Vista, com clínica geral, estética, implantes, lentes de contato dental, endodontia, clareamento, periodontia e check-up.",
+      "A primeira impressão no computador é boa: identidade dourada elegante, foto profissional da doutora e botão de WhatsApp com mensagem pronta. O que trava é o que vem depois, principalmente no celular, por onde chega a maior parte dos pacientes."
+    ],
+    "depois": "O site já tem Google Tag Manager e Pixel do Facebook instalados, ou seja, há anúncio trazendo gente. Por isso cada segundo de espera e cada seção que o paciente não encontra custam dinheiro.",
+    "medicao": {
+      "texto": "Leitura direta do código da página no ar e medição no navegador, em tela de computador (1280 px) e de celular (375 px), em 16/11/2026. Os tempos foram medidos com internet rápida; no 4G tendem a ser maiores.",
+      "linhas": [
+        ["Peso da página inicial", "16 MB", "ruim"],
+        ["Arquivos carregados", "100 · de 12 serviços", "medio"],
+        ["Títulos principais (H1)", "0 em 3 páginas", "ruim"],
+        ["Menu no celular", "não existe", "ruim"],
+        ["Avaliações do Google na página", "11", "bom"],
+        ["Aviso de cookies (LGPD)", "não encontrado", "ruim"],
+        ["Endereço, horário e CRO", "visíveis no rodapé", "bom"]
+      ]
+    }
+  },
+
+  "frentes": [
+    {
+      "kicker": "O que mais pesa",
+      "titulo": ["Nove fotos de antes e depois.", "Treze megabytes."],
+      "texto": "As fotos de \"Casos de Sucesso\" são a melhor prova da clínica. Hoje também são o motivo de a página demorar a abrir.",
+      "achados": [
+        {
+          "prioridade": "alta",
+          "titulo": "As 9 fotos de casos foram enviadas em tamanho original.",
+          "texto": "Cada foto pesa entre 1,3 e 1,7 MB. Juntas, somam cerca de 13 MB, quase 80% de tudo o que a página carrega. A maior imagem levou cerca de 10,5 s para aparecer.",
+          "dados": [
+            ["Peso das 9 fotos de casos", "≈ 13 MB", "ruim"],
+            ["Peso por foto", "1,3 a 1,7 MB", "ruim"],
+            ["Peso possível por foto", "80 a 150 KB", "bom"]
+          ],
+          "acao": "Exporto cada foto em WebP leve, sem perda visível, e faço carregar só quando o paciente rolar até elas."
+        },
+        {
+          "prioridade": "alta",
+          "titulo": "O conteúdo começa invisível e só aparece com animação.",
+          "texto": "22 blocos ficam escondidos até o paciente rolar até eles. No celular, quem rola rápido vê trechos em branco. E o Google lê os contadores como \"+ de 0 anos\" e \"0 pacientes\".",
+          "dados": [
+            ["Blocos com entrada animada", "22", "ruim"],
+            ["Contadores no código", "mostram 0", "ruim"]
+          ],
+          "acao": "Deixo todo o conteúdo visível desde o primeiro instante, com animações leves que não escondem nada."
+        }
+      ]
+    },
+    {
+      "kicker": "O caminho no celular",
+      "titulo": ["No computador há menu.", "No celular, não."],
+      "texto": "No telefone, o topo mostra só a logo e o botão \"Agendar consulta\". Para ver casos, tratamentos ou depoimentos, o paciente precisa rolar a página inteira.",
+      "achados": [
+        {
+          "prioridade": "alta",
+          "titulo": "Não existe menu de navegação no celular.",
+          "texto": "Sobre, Tratamentos, Casos e Depoimentos aparecem no computador, mas somem no telefone. A página tem cerca de 15 mil pixels de altura no celular, sem atalho para nenhuma seção.",
+          "dados": [
+            ["Itens de menu no computador", "4", "bom"],
+            ["Itens de menu no celular", "0", "ruim"],
+            ["Altura da página no celular", "≈ 15.000 px", "medio"]
+          ],
+          "acao": "Coloco um menu completo no celular e um botão de WhatsApp fixo que não cobre o texto, como acontece hoje com o título \"sorrisos\"."
+        },
+        {
+          "prioridade": "alta",
+          "titulo": "As páginas de Implantes e de Lentes estão escondidas.",
+          "texto": "As duas páginas existem e são os tratamentos de maior valor da clínica, mas nenhum link da página inicial leva até elas. Parecem páginas de anúncio que ficaram fora do caminho.",
+          "dados": [
+            ["Páginas de tratamento no ar", "2"],
+            ["Links da página inicial para elas", "0", "ruim"],
+            ["Tratamentos só com ícone e nome", "8", "medio"]
+          ],
+          "acao": "Ligo Implantes e Lentes ao menu e aos cards de tratamento, e dou a cada especialidade um texto curto com chamada para agendar."
+        }
+      ]
+    },
+    {
+      "kicker": "O que o Google lê",
+      "titulo": ["A clínica é da Bela Vista.", "O Google não sabe disso."],
+      "texto": "Quem procura \"dentista na Bela Vista\" ou \"lente de contato dental em São Paulo\" precisa encontrar essas palavras na página. Hoje elas não estão onde o Google procura.",
+      "achados": [
+        {
+          "prioridade": "alta",
+          "titulo": "A descrição no Google é o texto do menu.",
+          "texto": "No resultado de busca aparece \"Seg a sex: 9h às 18h Instagram Whatsapp Sobre Tratamentos Casos…\". O título é \"Página Inicial | Dra. Alexsandra - Dra. Alexsandra Silva\", com o nome repetido e sem dentista, bairro ou cidade.",
+          "dados": [
+            ["Descrição no Google", "texto do menu", "ruim"],
+            ["Títulos principais (H1)", "0 de 3 páginas", "ruim"],
+            ["Bairro ou cidade no título", "não", "ruim"]
+          ],
+          "acao": "Escrevo título, descrição e H1 de cada página para o paciente, como \"Dentista na Bela Vista, SP | Dra. Alexsandra Silva\"."
+        },
+        {
+          "prioridade": "media",
+          "titulo": "Falta a ficha de consultório local para o Google.",
+          "texto": "O código não informa que é um consultório odontológico com endereço e horário. Essa marcação ajuda a clínica a aparecer no Google Maps e nas buscas \"perto de mim\".",
+          "dados": [
+            ["Marcação de consultório odontológico", "não existe", "ruim"],
+            ["Endereço na página", "Rua Itapeva, 490", "bom"]
+          ],
+          "acao": "Adiciono a marcação de consultório odontológico, ligada ao perfil da clínica no Google."
+        },
+        {
+          "prioridade": "media",
+          "titulo": "Anúncios rastreando sem aviso de cookies, e restos de instalação.",
+          "texto": "O site carrega o Pixel do Facebook e ferramentas de anúncio do Google sem pedir consentimento, o que pede atenção com a LGPD na área da saúde. O post de exemplo \"Olá, mundo!\", de 2023, continua publicado, o rodapé diz 2025 e o destaque diz \"4MIL paciente satisfeitos\".",
+          "dados": [
+            ["Aviso de cookies", "não encontrado", "ruim"],
+            ["Post de exemplo publicado", "sim", "ruim"],
+            ["Imagens sem descrição", "15 de 36", "medio"]
+          ],
+          "acao": "Coloco aviso de cookies e política de privacidade, mantendo os anúncios medidos, e faço a revisão completa de texto."
+        }
+      ]
+    }
+  ],
+
+  "comecar": {
+    "rotulo": "Por onde começar",
+    "titulo": ["Primeiro abrir rápido no celular.", "Depois ser encontrada."],
+    "texto": "Começo pelo que o paciente sente nos primeiros segundos, porque os anúncios já estão trazendo gente. O Google vem logo em seguida.",
+    "cartao": {
+      "rotulo": "Frente imediata",
+      "titulo": "Fazer o site abrir rápido e levar ao WhatsApp.",
+      "itens": [
+        "Fotos de antes e depois leves, sem perder qualidade.",
+        "Menu completo e WhatsApp fixo no celular.",
+        "Implantes e Lentes ligadas ao menu, com chamada para agendar.",
+        "Título, descrição e H1 com Bela Vista e São Paulo."
+      ],
+      "nota": "Tudo isso aproveita o que a clínica já tem: a marca, a foto da doutora, as avaliações reais e a tecnologia que poucos consultórios oferecem."
+    }
+  },
+
+  "resumo": {
+    "rotulo": "Resumo",
+    "titulo": ["A clínica já tem o sorriso.", "O site só precisa mostrar."],
+    "texto": [
+      "A Dra. Alexsandra tem uma marca elegante, pacientes que recomendam e diferenciais de tecnologia. O que falta é a página abrir rápido no celular, levar o paciente até os tratamentos e dizer ao Google onde a clínica está.",
+      "Cada número deste diagnóstico foi medido no site no ar em 16/11/2026 e pode ser conferido."
+    ],
+    "cta": "Conversar sobre o plano"
+  }
+}
