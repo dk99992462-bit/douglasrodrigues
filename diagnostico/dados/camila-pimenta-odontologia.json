@@ -1,0 +1,176 @@
+{
+  "empresa": "Dra. Camila Pimenta Odontologia",
+  "dominio": "dracamilapimentadentista.com.br",
+  "data": "2026-11-17",
+  "whatsapp": "5511919386035",
+
+  "hero": {
+    "rotulo": "Diagnóstico de conformidade, conversão e celular",
+    "titulo": ["A marca é elegante.", "O site precisa passar a mesma segurança."],
+    "texto": "Clínica particular na **Vila Nova Conceição**, com identidade bem definida, fotos profissionais e avaliações reais do Google. Mas o site não mostra o **CRO**, grava a navegação dos visitantes sem aviso de cookies e tem a primeira tela difícil de ler no celular.",
+    "metricas": [
+      { "valor": "0", "texto": "páginas com o número do CRO da responsável técnica.", "tom": "ruim" },
+      { "valor": "404", "texto": "é o que abre no link \"Políticas de Privacidade\" do rodapé.", "tom": "ruim" },
+      { "valor": "2,2", "unidade": ": 1", "texto": "de contraste no botão principal. O mínimo é 4,5 : 1.", "tom": "ruim" },
+      { "valor": "1,2", "unidade": "MB", "texto": "de peso na página inicial. Dentro do recomendado.", "tom": "bom" }
+    ]
+  },
+
+  "hoje": {
+    "rotulo": "Como vocês estão hoje",
+    "titulo": ["A base é boa.", "Os riscos estão nos detalhes."],
+    "texto": [
+      "A **clínica da Dra. Camila Pimenta** atende na Rua Comendador Miguel Calfat, 59, na Vila Nova Conceição, com odontologia estética, cirúrgica e preventiva, e destaque para clareamento dental e extração de siso.",
+      "A primeira impressão é cuidada: verde oliva, taupe e o monograma \"CP\" formam uma marca coerente, as fotos da doutora são profissionais e há muito conteúdo, com 20 tratamentos descritos e 10 perguntas frequentes. O que pede atenção primeiro não é a aparência, e sim as regras do CFO, a LGPD e a leitura no celular."
+    ],
+    "depois": "O site usa o Microsoft Clarity, que grava a navegação dos visitantes, e envia eventos de conversão para um servidor externo. Ou seja, já existe medição. Falta fazer isso com o consentimento do paciente, como pede a LGPD na área da saúde.",
+    "medicao": {
+      "texto": "Leitura direta do código da página no ar e medição no navegador, em tela de computador (1280 px) e de celular (375 px), em 17/11/2026. Foram analisadas a página inicial, Sobre Nós, Contato, Tratamentos e Clareamento.",
+      "linhas": [
+        ["Peso da página inicial", "≈ 1,2 MB", "bom"],
+        ["Arquivos carregados", "93 · 33 de estilo", "medio"],
+        ["Número do CRO", "não aparece", "ruim"],
+        ["Política de privacidade", "link com erro 404", "ruim"],
+        ["Aviso de cookies (LGPD)", "não encontrado", "ruim"],
+        ["Avaliações do Google na página", "6", "bom"],
+        ["Menu no celular", "existe", "bom"]
+      ]
+    }
+  },
+
+  "frentes": [
+    {
+      "kicker": "O que protege a clínica",
+      "titulo": ["Antes do visual,", "as regras."],
+      "texto": "Publicidade odontológica e dados de pacientes têm regras próprias. Hoje o site deixa a clínica exposta em três pontos que são simples de resolver.",
+      "achados": [
+        {
+          "prioridade": "alta",
+          "titulo": "O número do CRO não aparece em nenhuma página.",
+          "texto": "Nas regras de publicidade do CFO, o nome e o número de inscrição no CRO da responsável técnica devem acompanhar a divulgação. Nenhuma das cinco páginas analisadas mostra o número.",
+          "dados": [
+            ["Páginas analisadas", "5"],
+            ["Páginas com o CRO", "0", "ruim"]
+          ],
+          "acao": "Coloco nome e CRO-SP no rodapé de todas as páginas e na seção sobre a doutora."
+        },
+        {
+          "prioridade": "alta",
+          "titulo": "A navegação é gravada sem aviso de cookies.",
+          "texto": "O Microsoft Clarity cria os cookies _clck e _clsk logo na entrada, sem pedir consentimento. O formulário de contato coleta nome, e-mail e telefone sem link para a política, e o link \"Políticas de Privacidade\" do rodapé dá erro 404.",
+          "dados": [
+            ["Aviso de cookies", "não encontrado", "ruim"],
+            ["Cookies de gravação na entrada", "2", "ruim"],
+            ["Página de privacidade", "erro 404", "ruim"]
+          ],
+          "acao": "Coloco aviso de cookies, ativo o Clarity só depois do \"Aceitar\" e publico uma política de privacidade de verdade."
+        },
+        {
+          "prioridade": "alta",
+          "titulo": "Há promessas de resultado no texto.",
+          "texto": "A página inicial diz que o protocolo de prevenção \"reduz riscos de cáries e gengivite em até 99%\", e a página de clareamento promete resultado \"livre de sensibilidade\". Percentuais sem fonte e garantia de resultado são o tipo de frase que as regras de publicidade odontológica pedem para evitar.",
+          "dados": [
+            ["Promessa de percentual", "\"até 99%\"", "ruim"],
+            ["Garantia de resultado", "\"livre de sensibilidade\"", "ruim"]
+          ],
+          "acao": "Reescrevo esses trechos com foco no cuidado e no acompanhamento, sem garantir resultado."
+        }
+      ]
+    },
+    {
+      "kicker": "O caminho até o WhatsApp",
+      "titulo": ["A foto é ótima.", "O texto precisa de um lugar próprio."],
+      "texto": "Na primeira tela, título e texto ficam em branco sobre a foto. No computador eles se perdem no fundo claro; no celular, ficam em cima do rosto da doutora.",
+      "achados": [
+        {
+          "prioridade": "alta",
+          "titulo": "A primeira tela é difícil de ler.",
+          "texto": "O botão \"Agendar Consulta\" tem texto claro sobre taupe, com contraste de 2,2 : 1, menos da metade do mínimo recomendado. É o botão mais importante do site.",
+          "dados": [
+            ["Contraste do botão principal", "2,2 : 1", "ruim"],
+            ["Mínimo recomendado", "4,5 : 1", "bom"]
+          ],
+          "acao": "Coloco o texto em fundo sólido ao lado da foto e o botão em verde oliva com texto branco."
+        },
+        {
+          "prioridade": "media",
+          "titulo": "Vinte tratamentos seguidos, com o mesmo ícone.",
+          "texto": "A página inicial lista 20 tratamentos em sequência, todos com a mesma imagem de ícone. Os destaques da doutora, clareamento e extração de siso, ficam perdidos no meio, e o celular precisa de mais de 12 mil pixels de rolagem.",
+          "dados": [
+            ["Cards de tratamento na página inicial", "20", "medio"],
+            ["Imagens de ícone diferentes", "1", "ruim"],
+            ["Altura da página no celular", "≈ 12.400 px", "medio"]
+          ],
+          "acao": "Organizo em 8 tratamentos principais com ícones próprios e dou destaque ao clareamento e ao protocolo de prevenção."
+        }
+      ]
+    },
+    {
+      "kicker": "O que o Google lê",
+      "titulo": ["A clínica é da Vila Nova Conceição.", "O título não diz."],
+      "texto": "Quem procura \"dentista na Vila Nova Conceição\" ou \"clareamento dental na Zona Sul\" precisa encontrar o nome da doutora e o bairro onde o Google procura.",
+      "achados": [
+        {
+          "prioridade": "media",
+          "titulo": "Título e H1 genéricos, e link sem imagem.",
+          "texto": "O título da página inicial é \"Clínica Odontológica em São Paulo - Zona Sul\" e o H1 é \"Clínica Odontológica em São Paulo\". O nome da doutora e o bairro não aparecem, e o link compartilhado no WhatsApp sai sem foto.",
+          "dados": [
+            ["Nome da doutora no título", "não", "ruim"],
+            ["Bairro no título", "não", "ruim"],
+            ["Imagem de compartilhamento", "não existe", "ruim"]
+          ],
+          "acao": "Escrevo título e H1 como \"Dra. Camila Pimenta | Dentista na Vila Nova Conceição\" e crio a imagem de compartilhamento com a foto da doutora."
+        },
+        {
+          "prioridade": "media",
+          "titulo": "Falta a ficha de consultório e as fotos não têm descrição real.",
+          "texto": "O código informa ao Google só que é um site, sem marcação de consultório com endereço e telefone. 17 imagens da página inicial têm a mesma descrição, \"dentista-zona-sul-sp\", e as 8 imagens da página Sobre não têm descrição.",
+          "dados": [
+            ["Marcação de consultório odontológico", "não existe", "ruim"],
+            ["Imagens com a mesma descrição", "17", "ruim"],
+            ["Imagens sem descrição em Sobre", "8 de 8", "ruim"]
+          ],
+          "acao": "Adiciono a marcação de consultório ligada ao perfil no Google e escrevo uma descrição real para cada foto."
+        },
+        {
+          "prioridade": "baixa",
+          "titulo": "Nome antigo, pequenos erros e um script de terceiros.",
+          "texto": "A página Sobre diz \"Na Viv. Clínica\". Há erros como \"Cínica Particular\", \"Claramento Dental\" e \"aliemntares\". A página também envia eventos para \"track-rank-rent-conversion\", em um servidor externo que não consegui identificar.",
+          "dados": [
+            ["Nome antigo da clínica", "\"Viv. Clínica\"", "medio"],
+            ["Erros de digitação encontrados", "3", "medio"],
+            ["Script externo não identificado", "1", "medio"]
+          ],
+          "acao": "Faço a revisão completa de texto e confirmo com vocês quem é o dono do script antes de mantê-lo."
+        }
+      ]
+    }
+  ],
+
+  "comecar": {
+    "rotulo": "Por onde começar",
+    "titulo": ["Primeiro proteger a clínica.", "Depois facilitar o agendamento."],
+    "texto": "Começo pelo que expõe a clínica às regras do CFO e à LGPD, porque é rápido de resolver. Em seguida, a primeira tela e o celular, que levam o paciente ao WhatsApp.",
+    "cartao": {
+      "rotulo": "Frente imediata",
+      "titulo": "Conformidade e uma primeira tela que se lê.",
+      "itens": [
+        "Nome e CRO-SP em todas as páginas.",
+        "Aviso de cookies e política de privacidade publicada.",
+        "Textos sem promessa de resultado.",
+        "Título legível ao lado da foto e botão principal com bom contraste."
+      ],
+      "nota": "Tudo isso aproveita o que a clínica já tem: a marca verde oliva, as fotos da doutora, as avaliações reais e um site que já carrega rápido."
+    }
+  },
+
+  "resumo": {
+    "rotulo": "Resumo",
+    "titulo": ["A marca já transmite cuidado.", "O site precisa transmitir segurança."],
+    "texto": [
+      "A Dra. Camila tem uma identidade elegante, fotos profissionais e pacientes que recomendam. O que falta é mostrar o CRO, tratar os dados dos visitantes como pede a LGPD, tirar as promessas de resultado e deixar a primeira tela fácil de ler no celular.",
+      "Cada número deste diagnóstico foi medido no site no ar em 17/11/2026 e pode ser conferido."
+    ],
+    "cta": "Conversar sobre o plano"
+  }
+}
